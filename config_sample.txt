@@ -1,0 +1,23 @@
+# Digital B2C Venture Viability - Configuration File (v2)
+# --------------------------------------------------
+iterations = 10000
+
+# Total Traffic (V)
+V_min = 20000.0
+V_ml = 50000.0
+V_max = 100000.0
+
+# Conversion Rate (Cr)
+Cr_min = 0.015
+Cr_ml = 0.028
+Cr_max = 0.045
+
+# Average Order Value (AOV)
+AOV_min = 35.0
+AOV_ml = 75.0
+AOV_max = 150.0
+
+# Cost Per Acquisition (CPA)
+CPA_min = 15.0
+CPA_ml = 35.0
+CPA_max = 65.0

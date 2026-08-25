@@ -1,0 +1,23 @@
+# Digital B2C Venture Viability - Configuration File (ZUS Reference Case)
+# ----------------------------------------------------------------------
+iterations = 10000
+
+# Total Traffic / Volume (V) - Based on 6-Month AP (Cups / Orders)
+V_min = 7143.0
+V_ml = 25000.0
+V_max = 42857.0
+
+# Conversion Rate (Cr) - Based on Branch8 F&B Benchmark
+Cr_min = 0.045
+Cr_ml = 0.0525
+Cr_max = 0.060
+
+# Average Order Value (AOV) - Based on ZUS Menu (Americano to Frappe)
+AOV_min = 6.90
+AOV_ml = 11.20
+AOV_max = 15.90
+
+# Cost Per Acquisition (CPA) - Based on 50-Creator Omnichannel Seeding
+CPA_min = 0.36
+CPA_ml = 2.90
+CPA_max = 29.00
